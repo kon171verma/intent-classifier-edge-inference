@@ -2,11 +2,11 @@
   "schema_version": 1,
   "version": "v1.0",
   "experiments": {
-    "repository": "kon172verma/intent-classifier-experiments",
+    "repository": "kon171verma/intent-classifier-experiments",
     "revision": "225a5766f66d752de4090ea228611418c7847a7b"
   },
   "release": {
-    "repository": "kon172verma/intent-classifier",
+    "repository": "kon171verma/intent-classifier",
     "revision": "7f160918f6b5bdf330deee52512a4f5dcb11af84"
   },
   "dataset": {

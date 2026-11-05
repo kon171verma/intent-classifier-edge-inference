@@ -1,11 +1,11 @@
 # Release publication
 
 `release.py` publishes the locally built artifacts for one manifest version to
-the single Hugging Face model repository `kon172verma/intent-classifier`.
+the single Hugging Face model repository `kon171verma/intent-classifier`.
 Each release model receives a versioned subfolder:
 
 ```text
-kon172verma/intent-classifier/
+kon171verma/intent-classifier/
   v1.0-qwen3-0.6b/
     README.md
     benchmark_provenance.json

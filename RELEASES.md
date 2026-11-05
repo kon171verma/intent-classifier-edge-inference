@@ -3,11 +3,11 @@
 This file tracks finalized (and in-progress) releases. Each release picks the
 2 best models from a version's experiments, merges/unloads them, and
 publishes merged + GGUF + ONNX artifacts to the HF release repo
-([kon172verma/intent-classifier](https://huggingface.co/kon172verma/intent-classifier)),
+([kon171verma/intent-classifier](https://huggingface.co/kon171verma/intent-classifier)),
 then tags this GitHub repo with the version.
 
 Adapters for every release live in the HF experiments repo
-([kon172verma/intent-classifier-experiments](https://huggingface.co/kon172verma/intent-classifier-experiments))
+([kon171verma/intent-classifier-experiments](https://huggingface.co/kon171verma/intent-classifier-experiments))
 under the matching version folder — see `EXPERIMENTS.jsonl` for the full log.
 
 ## Next version in progress

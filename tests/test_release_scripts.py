@@ -52,7 +52,7 @@ class ReleaseScriptTests(unittest.TestCase):
             destination.mkdir()
             (destination / "README.md").write_text("Manual root documentation", encoding="utf-8")
             (destination / "LICENSE").write_text("Manual root license", encoding="utf-8")
-            repo_id = "kon172verma/intent-classifier"
+            repo_id = "kon171verma/intent-classifier"
             result = assemble_release_tree(
                 repo_root=repo_root,
                 manifest=manifest,

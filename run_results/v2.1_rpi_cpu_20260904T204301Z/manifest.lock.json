@@ -12,7 +12,7 @@
       }
     },
     "experiments": {
-      "repository": "kon172verma/intent-classifier-experiments",
+      "repository": "kon171verma/intent-classifier-experiments",
       "revision": "225a5766f66d752de4090ea228611418c7847a7b"
     },
     "models": [
@@ -377,7 +377,7 @@
       "template_id": "v2-positional-id"
     },
     "release": {
-      "repository": "kon172verma/intent-classifier",
+      "repository": "kon171verma/intent-classifier",
       "revision": "7f160918f6b5bdf330deee52512a4f5dcb11af84"
     },
     "schema_version": 1,
@@ -542,10 +542,10 @@
       "test_anchor": "benchmark_data/10k/test_anchor.json"
     },
     "manifest": {
-      "experiments_repository": "kon172verma/intent-classifier-experiments",
+      "experiments_repository": "kon171verma/intent-classifier-experiments",
       "experiments_revision": "225a5766f66d752de4090ea228611418c7847a7b",
       "release": {
-        "repository": "kon172verma/intent-classifier",
+        "repository": "kon171verma/intent-classifier",
         "revision": "7f160918f6b5bdf330deee52512a4f5dcb11af84"
       },
       "version": "v2.1"

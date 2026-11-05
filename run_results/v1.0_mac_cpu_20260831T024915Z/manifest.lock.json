@@ -12,7 +12,7 @@
       }
     },
     "experiments": {
-      "repository": "kon172verma/intent-classifier-experiments",
+      "repository": "kon171verma/intent-classifier-experiments",
       "revision": "225a5766f66d752de4090ea228611418c7847a7b"
     },
     "models": [
@@ -472,7 +472,7 @@
       "test_anchor": "benchmark_data/1k/test_anchor.json"
     },
     "manifest": {
-      "experiments_repository": "kon172verma/intent-classifier-experiments",
+      "experiments_repository": "kon171verma/intent-classifier-experiments",
       "experiments_revision": "225a5766f66d752de4090ea228611418c7847a7b",
       "version": "v1.0"
     },

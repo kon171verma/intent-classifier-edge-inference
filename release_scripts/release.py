@@ -305,7 +305,7 @@ def _parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--repo-id",
-        default="kon172verma/intent-classifier",
+        default="kon171verma/intent-classifier",
         help="Single Hugging Face model repository to receive release folders.",
     )
     parser.add_argument(

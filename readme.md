@@ -2,7 +2,7 @@
 
 ## Related Repositories
 
-- **Training** — [kon172verma/intent-classifier](https://github.com/kon172verma/intent-classifier) (GitHub): fine-tuning code, configs, and reports.
+- **Training** — [kon171verma/intent-classifier](https://github.com/kon171verma/intent-classifier) (GitHub): fine-tuning code, configs, and reports.
 - **Experiments** — [kon172verma/intent-classifier-experiments](https://huggingface.co/kon172verma/intent-classifier-experiments) (Hugging Face): every adapter produced during experimentation, organized by version.
 - **Releases** — the [Hugging Face intent-classifier repository](https://huggingface.co/kon172verma/intent-classifier), with one versioned folder per
   fine-tuned model containing merged Transformers weights plus GGUF and ONNX
@@ -29,7 +29,7 @@ Primary target models:
 
 Fine-tuning happens outside this repository.
 
-- [kon172verma/intent-classifier](https://github.com/kon172verma/intent-classifier) (GitHub) is used for fine-tuning code and workflows.
+- [kon171verma/intent-classifier](https://github.com/kon171verma/intent-classifier) (GitHub) is used for fine-tuning code and workflows.
 - [kon172verma/intent-classifier-experiments](https://huggingface.co/kon172verma/intent-classifier-experiments) (Hugging Face) holds every adapter produced during experimentation, versioned by folder.
 - The [Hugging Face release repository](https://huggingface.co/kon172verma/intent-classifier)
   holds version/model-scoped folders containing merged model weights and
